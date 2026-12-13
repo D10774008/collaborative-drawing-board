@@ -16,8 +16,41 @@ fn main() -> Result<(), eframe::Error> {
     eframe::run_native(
         "协作绘图板",
         options,
-        Box::new(|_cc| Box::new(DrawingApp::new())),
+        Box::new(|cc| {
+            install_chinese_font(&cc.egui_ctx);
+            Box::new(DrawingApp::new())
+        }),
     )
+}
+
+/// egui 默认字体不含中文，加载 Windows 自带中文字体，让按钮和状态文字可见。
+fn install_chinese_font(ctx: &egui::Context) {
+    let candidates = [
+        "C:/Windows/Fonts/simhei.ttf",
+        "C:/Windows/Fonts/Deng.ttf",
+        "C:/Windows/Fonts/msyh.ttc",
+    ];
+    for path in candidates {
+        if let Ok(bytes) = std::fs::read(path) {
+            let mut fonts = egui::FontDefinitions::default();
+            fonts
+                .font_data
+                .insert("chinese".to_owned(), egui::FontData::from_owned(bytes));
+            fonts
+                .families
+                .entry(egui::FontFamily::Proportional)
+                .or_default()
+                .insert(0, "chinese".to_owned());
+            fonts
+                .families
+                .entry(egui::FontFamily::Monospace)
+                .or_default()
+                .insert(0, "chinese".to_owned());
+            ctx.set_fonts(fonts);
+            return;
+        }
+    }
+    eprintln!("未找到中文字体，界面文字可能显示为空白");
 }
 
 struct DrawingApp {
