@@ -3,33 +3,31 @@
 ========================================
 
 老师要求：组长提交 ppt 链接（第四问）+ zip 链接（第五问），组员不交。
+要求的格式：https://A-Member-name.github.io/site/GroupNumber/project.pptx
+             https://A-Member-name.github.io/site/GroupNumber/project.zip
+本组：A-Member-name = D10774008，GroupNumber = 3
 
-----------------------------------------
-【PPT 链接】（第四问）
-以下两条任选其一，第一条是英文版 PPT：
+========================================
+【PPT 链接】（第四问）—— 老师要求的标准格式
+https://D10774008.github.io/site/3/project.pptx
 
-网页预览（可在 GitHub 里直接看）：
-https://github.com/D10774008/collaborative-drawing-board/blob/main/submissions/CollaborativeDrawingBoard_EN.pptx
+【ZIP 链接】（第五问）—— 老师要求的标准格式
+https://D10774008.github.io/site/3/project.zip
+（含源代码 + 编译指令 build instructions + 可执行程序 executable）
 
-直接下载：
-https://raw.githubusercontent.com/D10774008/collaborative-drawing-board/main/submissions/CollaborativeDrawingBoard_EN.pptx
+========================================
+备用链接（同样可用，放在源码仓库里）：
+PPT: https://github.com/D10774008/collaborative-drawing-board/blob/main/submissions/CollaborativeDrawingBoard_EN.pptx
+ZIP: https://github.com/D10774008/collaborative-drawing-board/blob/main/submissions/%E5%8D%8F%E4%BD%9C%E7%BB%98%E5%9B%BE%E6%9D%BF-%E8%AF%BE%E5%A0%82%E6%BC%94%E7%A4%BA%E5%8C%85.zip
 
-----------------------------------------
-【ZIP 链接】（第五问）
-工程文件夹打包，含源代码 + 编译指令 + 可执行程序。
-
-网页预览：
-https://github.com/D10774008/collaborative-drawing-board/blob/main/submissions/%E5%8D%8F%E4%BD%9C%E7%BB%98%E5%9B%BE%E6%9D%BF-%E8%AF%BE%E5%A0%82%E6%BC%94%E7%A4%BA%E5%8C%85.zip
-
-直接下载：
-https://raw.githubusercontent.com/D10774008/collaborative-drawing-board/main/submissions/%E5%8D%8F%E4%BD%9C%E7%BB%98%E5%9B%BE%E6%9D%BF-%E8%AF%BE%E5%A0%82%E6%BC%94%E7%A4%BA%E5%8C%85.zip
-
-----------------------------------------
-【GitHub 仓库主页】（可选一并附上）
+GitHub 仓库主页（可选一并附上）：
 https://github.com/D10774008/collaborative-drawing-board
 
-----------------------------------------
+========================================
 说明：
-- 以上链接基于公开仓库 main 分支，无需登录即可打开/下载。
-- 如果提交系统要求"链接文字 + URL"，直接复制上面的地址即可。
+- 标准格式链接来自 D10774008.github.io 的 GitHub Pages 站点（仓库 site，
+  文件路径 site/3/project.pptx 与 site/3/project.zip），已确认 Pages 构建完成
+  （状态 built，提交 1cdecf7），文件已在仓库中，公开无需登录即可打开/下载。
 - 课堂演示：下载 zip 解压后，双击「一键启动演示.bat」，无需现场编译。
+- 老师还要求：用另一位组员的 Windows 电脑实测源码能编译出可执行程序，
+  请务必在提交前找组员验证一次。
