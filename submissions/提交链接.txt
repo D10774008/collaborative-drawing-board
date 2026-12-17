@@ -9,10 +9,10 @@
 
 ========================================
 【PPT 链接】（第四问）—— 老师要求的标准格式
-https://D10774008.github.io/site/3/project.pptx
+https://d10774008.github.io/site/3/project.pptx
 
 【ZIP 链接】（第五问）—— 老师要求的标准格式
-https://D10774008.github.io/site/3/project.zip
+https://d10774008.github.io/site/3/project.zip
 （含源代码 + 编译指令 build instructions + 可执行程序 executable）
 
 ========================================
